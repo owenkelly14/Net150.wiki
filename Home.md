@@ -3,11 +3,17 @@ DAY 1:
 OSI Model (Open Systems Interconnection) - 7 layers
 
 7: Application - The data the computer is receiving
+
 6: Presentation - Compression, encrypting and other encoding
+
 5: Session - Session set up and session teardown (session 
+
 4: Transport - Port numbers tell the receiver what application the data is for. Port 80 - HTTP web traffic | Port 25 - SMTP email | Port 22 - SSH 
+
 3: Network - IP addresses of sender and receiver
+
 2: Datalink - Defines how packets get onto the media (prevent collisions & are they ready?)
+
 1: Physical - Physically send the bits of media (copper wire, fiber optic, radio waves)
 
 
