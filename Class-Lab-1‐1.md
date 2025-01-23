@@ -1,7 +1,6 @@
 Class Lab 1-1
 
-![{D296141A-832D-4AA7-92DF-E69AF0B75D78}](https://github.com/user-attachments/assets/0ae05c6e-c60d-487d-9142-eb71f120afaa)
 
+![{0C49D586-8B34-427D-957D-212BF8678584}](https://github.com/user-attachments/assets/aa6f8c6b-e449-4d3e-ae10-53117cd6645f)
 
-![{6DB3EA27-CED0-4AB6-A5E4-BAA09B201D37}](https://github.com/user-attachments/assets/2a272141-8ebf-47fc-9269-ec41c0deac83)
-
+![{0502EB2F-5D73-46ED-862B-8425E85FD267}](https://github.com/user-attachments/assets/c8818a70-74f4-4863-b6df-0b857a5995c3)
