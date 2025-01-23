@@ -40,5 +40,11 @@ MAC addresses have has an electronic hardware interface to the LAN called a Netw
 12 Hexadecimal Digits
 
 
+IP addresses include both the Network ID (ZIP code) and Host ID (Street address)
+
+32 bit binary string 
+
+Devices use binary logic to communicate on the network
+
 
 
