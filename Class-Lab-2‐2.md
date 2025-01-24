@@ -1,3 +1,9 @@
+In this lab we used Wireshark to capture and analyze packets from ping requests
+
+It was challenging to find some of the information I was looking for because I was unfamiliar with Wireshark
+
+
+
 What is a MAC address and what are its components? - A unique identifier for a device on a network, it has an OUI and an NIC
 
 How to get a MAC address. - You can use the ipconfig /all command
