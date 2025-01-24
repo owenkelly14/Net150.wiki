@@ -1,5 +1,9 @@
 Class Lab 1-1
 
+In this lab we used basic commands in a Win VM 
+
+The commands we used are ping, ipconfig, nslookup, tracert
+
 
 ![{0C49D586-8B34-427D-957D-212BF8678584}](https://github.com/user-attachments/assets/aa6f8c6b-e449-4d3e-ae10-53117cd6645f)
 
@@ -11,3 +15,9 @@ Class Lab 1-1
 
 ![{1F5A6702-7AFF-42FE-9DDC-E8C8AEAEF77F}](https://github.com/user-attachments/assets/6fed3e24-c9b3-4442-ae85-d0eadfb79e9c)
 11 hops
+
+![{C3A5A577-D9D8-43F6-A3E2-A3A3598D749D}](https://github.com/user-attachments/assets/2f9b512f-d839-4c5d-b24f-af3c5e1b2e3e)
+3 IP addresses
+
+![{F6CAD521-932C-4701-9E2F-2C55A4F13633}](https://github.com/user-attachments/assets/0f988ac0-c8ac-4e29-a930-b26571689a2d)
+3 IP addresses
