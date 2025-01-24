@@ -1,3 +1,6 @@
+In this Lab we used Packet tracker to simulate connecting devices to a switch and sending ping requests in a network.
+
+
 
 How do you deploy workstations and switches in Packet Tracer? - You go to the device type selection box and drag them onto the screen
 
