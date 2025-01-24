@@ -1,6 +1,9 @@
 What is a MAC address and what are its components? - A unique identifier for a device on a network, it has an OUI and an NIC
+
 How to get a MAC address. - You can use the ipconfig /all command
+
 What is Wireshark and how to use it. - It allows you to track and capture network traffic in order to analyze packets
+
 How to find a protocol in Wireshark. - It is displayed in the 5th column and you can also filter for certain protocols 
 
 
