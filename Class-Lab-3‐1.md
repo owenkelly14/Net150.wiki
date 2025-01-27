@@ -16,3 +16,7 @@ Deliverable 4:
 Deliverable 5:
 
 ![{A8090155-026C-4D80-AC0B-4804F571E9C6}](https://github.com/user-attachments/assets/039682a3-6287-4528-908e-5cf634146272)
+
+Deliverable 6: 
+
+It comes back to the default gateway of my system. I cannot see the MAC address of the Google DNS server
