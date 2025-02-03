@@ -1,4 +1,5 @@
 MAC address: 000B.BE24.9OC4
+
 There is no IP address yet.
 
 The switch has no IP addresses
