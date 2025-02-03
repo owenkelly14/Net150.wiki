@@ -1,3 +1,5 @@
+In this lab we used packet tracker to simulate the process of building a routing table
+
 MAC address: 000B.BE24.9OC4
 
 There is no IP address yet.
