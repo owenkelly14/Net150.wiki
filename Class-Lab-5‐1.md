@@ -2,6 +2,8 @@ In this lab we practiced assigning default gateways, and IP address' as well as 
 
 To connect the router I had to install modules and then assign a default gateway that matched the LAN I wanted to connect to. 
 
+I noticed no difference in the sniffer data when connected to a hub other than the sequence number of the ICMP
+
 ![{BC68584B-CCBE-40B8-A82B-9198D414709A}](https://github.com/user-attachments/assets/9e281a16-b0d3-4ddc-965d-ac187928b902)
 
 ![{BBACE267-1A17-4DBE-8FAA-CDF84293D321}](https://github.com/user-attachments/assets/cda88355-91f8-470b-94d0-c01dcabc2141)
