@@ -1,0 +1,1 @@
+Routers are used for breaking up broadcast domains
