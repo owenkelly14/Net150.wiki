@@ -10,3 +10,8 @@ TASK 2:
 The port status for the 1.1 network was set to off and there was no IP address assigned to it.
 
 I figured this out because packet tracer showed red triangles on the connection indicating it wasn't on
+
+
+TASK 3:
+![{87804BE1-79AA-4046-A60D-7945A018D5CD}](https://github.com/user-attachments/assets/790a07e1-12c8-4474-b923-fd2517bcc72e)
+The cabling was all messed up. cables were in the wrong ports and after rewiring the whole network all pings went through
