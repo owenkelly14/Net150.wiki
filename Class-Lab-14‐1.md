@@ -3,3 +3,10 @@ TASK 1:
 The laptop on the 1.1 network had no default gateway
 
 I took no specific approach for this task I just opened the config of the laptop and saw it missing
+
+
+TASK 2:
+![{985D41BA-99FA-4FB4-B541-41102023E525}](https://github.com/user-attachments/assets/e57ac98d-bfeb-4f79-8caa-8eecdfabb5a4)
+The port status for the 1.1 network was set to off and there was no IP address assigned to it.
+
+I figured this out because packet tracer showed red triangles on the connection indicating it wasn't on
