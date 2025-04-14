@@ -20,3 +20,7 @@ The cabling was all messed up. cables were in the wrong ports and after rewiring
 TASK 4:
 ![{85C1077C-EAF0-47A9-8823-AE36D5E431A7}](https://github.com/user-attachments/assets/6fe0e9e8-769d-4e6e-aee7-a193681d5bff)
 It was missing a static route on router 3. I spent a lot of time trying to route it to the default gateway instead of the Net address.
+
+TASK 5:
+![{B91409DE-4C16-4FC9-98E0-57E997D520C7}](https://github.com/user-attachments/assets/9aa95906-e82b-47e5-bb1f-d17e77e3e664)
+I made sure each device was connected to the correct VLAN and rewired the laptops to be on Fa/1 
