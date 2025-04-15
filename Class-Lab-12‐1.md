@@ -5,12 +5,21 @@ In this Lab we learned how to set up a wireless router
 ![image](https://github.com/user-attachments/assets/21694475-4c02-485a-a182-ee296a7a1d50)
 
 To configure wireless connection on laptop:
+
 Click Laptop 1 > Desktop > PC Wireless
+
 Click the Profiles tab
+
 Click New
+
 Name the new profile Wireless Access
+
 On the next screen, click Advanced Setup. Leave on Infrastructure Mode,
+
 Manually enter the SSID of your network on Wireless Network Name. Click Next
+
 Choose Obtain network settings automatically (DHCP) as the network settings, then click Next
+
 On Wireless Security, choose WPA2-Personal as the method of encryption and click Next
+
 Click Save, then click Connect to Network
