@@ -5,7 +5,7 @@ In this Lab we learned how to set up a wireless router
 ![image](https://github.com/user-attachments/assets/21694475-4c02-485a-a182-ee296a7a1d50)
 
 TO CONFIGURE WIRELESS CONNECTION ON LAPTOP:
-
+---------------------------------------------
 Click Laptop 1 > Desktop > PC Wireless
 
 Click the Profiles tab
@@ -26,7 +26,7 @@ Click Save, then click Connect to Network
 
 
 TO CONFIGURE WIRELESS ROUTER'S NETWORK:
-
+------------------------------------------
 Click WR > GUI tab
 
 Set the Internet Connection type to Static IP
