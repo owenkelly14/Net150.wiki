@@ -23,3 +23,4 @@ Choose Obtain network settings automatically (DHCP) as the network settings, the
 On Wireless Security, choose WPA2-Personal as the method of encryption and click Next
 
 Click Save, then click Connect to Network
+---------------------------------------------------------------------------------------------------------------
