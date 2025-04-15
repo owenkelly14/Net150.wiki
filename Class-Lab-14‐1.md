@@ -16,6 +16,7 @@ TASK 3:
 ![{87804BE1-79AA-4046-A60D-7945A018D5CD}](https://github.com/user-attachments/assets/790a07e1-12c8-4474-b923-fd2517bcc72e)
 The cabling was all messed up. cables were in the wrong ports and after rewiring the whole network all pings went through
 
+Using the top down method, I checked everything ending with the cabling which ended up being the problem
 
 TASK 4:
 ![{85C1077C-EAF0-47A9-8823-AE36D5E431A7}](https://github.com/user-attachments/assets/6fe0e9e8-769d-4e6e-aee7-a193681d5bff)
