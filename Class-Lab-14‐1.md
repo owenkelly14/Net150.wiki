@@ -27,3 +27,5 @@ I used the Follow the path method. Using the PDU ping I found which router didn'
 TASK 5:
 ![{B91409DE-4C16-4FC9-98E0-57E997D520C7}](https://github.com/user-attachments/assets/9aa95906-e82b-47e5-bb1f-d17e77e3e664)
 I made sure each device was connected to the correct VLAN and rewired the laptops to be on Fa/1 
+
+After seeing two categories of devices, I assumed it was going to be an issue with the VLANS.  
